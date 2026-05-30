@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+test-sdk.mjs
+*.log
+.DS_Store

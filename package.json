@@ -1,0 +1,29 @@
+{
+  "name": "bento-beta-bounty-submission",
+  "version": "1.0.0",
+  "description": "Bento Guard beta integration, scenario tests, and structured feedback for Superteam Earn",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "agent": "node --import tsx src/agent/demo-agent.ts",
+    "scenarios": "node --import tsx src/run-scenarios.ts",
+    "check:registration": "node --import tsx -e \"import { checkAgentRegistration } from './src/bento/security-layer.ts'; console.log(await checkAgentRegistration());\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mykcryptodev/earn-bento-beta-bounty-bento-security-layer-for-ai.git"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@bentoguard/sdk": "^1.2.4",
+    "@solana/web3.js": "^1.98.4",
+    "bs58": "^6.0.0",
+    "dotenv": "^17.4.2",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.3",
+    "typescript": "^5.9.3"
+  }
+}
